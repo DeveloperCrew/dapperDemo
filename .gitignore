@@ -1,0 +1,26 @@
+# dependencies
+node_modules/
+
+# build output
+.next/
+out/
+build/
+
+# Cloudflare
+.wrangler/
+.dev.vars*
+
+*.tsbuildinfo
+next-env.d.ts
+
+# secrets
+.env
+.env*.local
+*.pem
+
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.zip

@@ -1,0 +1,96 @@
+html {scroll-behavior:smooth}
+#main .framer-eodg1n [style*="translateY(500px)"],
+#main .framer-1jew74l [style*="rotateY"] {transform:none!important}
+#main .framer-1jew74l ul,#main .framer-1tf9du3 ul {opacity:1!important}
+#main .framer-1tf9du3 ul {transition:transform .6s ease}
+#main .framer-1jew74l ul {animation:marquee 22s linear infinite}
+@keyframes marquee {to {transform:translateX(-100%)}}
+.phone-menu {position:fixed;z-index:99999;left:4%;right:4%;background:#faf5ea;padding:20px;box-shadow:0 12px 25px #0002}
+.phone-menu a {display:block;color:#242019;font:500 18px Inter,sans-serif;padding:10px;text-decoration:none}
+#main [data-framer-name="Hamburger"],#main button {cursor:pointer}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}#main .framer-1jew74l ul{animation:none}}
+
+#main .framer-1tf9du3 [style*="opacity:0;align-items"] {opacity:1!important;pointer-events:none}
+#main .framer-1tf9du3 button {pointer-events:auto}
+#main .framer-1jew74l ul {width:max-content!important}
+#main .framer-1jew74l li {flex:none}
+@keyframes ticker {from{transform:translateX(0)}to{transform:translateX(-50%)}}
+#main .framer-1jew74l ul {animation-name:ticker}
+html {-webkit-text-size-adjust:100%;text-size-adjust:100%}
+#main .framer-hk2u6r h1.framer-text {
+  --framer-font-family:"Staatliches","Staatliches Placeholder",sans-serif;
+  --framer-font-size:80px;
+  --framer-line-height:80%;
+  --framer-letter-spacing:-.02em;
+  --framer-font-weight:400;
+}
+@media(max-width:1199.98px){#main .framer-hk2u6r h1.framer-text{--framer-font-size:64px}}
+@media(max-width:809.98px){#main .framer-hk2u6r h1.framer-text{--framer-font-size:48px}}
+#main [id^=service], #pricing {scroll-margin-top:100px}
+#main .framer-hk2u6r {overflow:clip}
+@media (prefers-reduced-motion:no-preference){
+  #main a .framer-17cpdx7-container {transition:transform .25s ease}
+  #main a:hover .framer-17cpdx7-container {transform:translateX(4px)}
+  #main a .framer-96ebbd-container {transition:opacity .25s,transform .25s}
+  #main a:hover .framer-96ebbd-container {opacity:1!important;transform:rotate(0deg)!important}
+}
+@media (prefers-reduced-motion:reduce){#main .framer-1tf9du3 ul{transition:none}}
+
+/* Hover effects: service cards turn to colour, review cards draw their accent line. */
+#main .framer-pt4yv1 {transition:filter .4s ease}
+#main .framer-2GrI6:hover .framer-pt4yv1, #main a:focus-visible .framer-pt4yv1 {filter:brightness(1) grayscale(0)!important}
+#main .framer-1okvodc {transition:width .4s ease,opacity .2s ease}
+#main .framer-NjGVp:hover .framer-1okvodc {width:100%!important;opacity:1!important}
+@media(prefers-reduced-motion:reduce){#main .framer-pt4yv1,#main .framer-1okvodc{transition:none}}
+
+/* TikTok is unavailable in India */
+:has(> a[aria-label="Social Media Icon"][href^="https://wa.me/"]){display:none!important}
+
+/* founder signature was dark text on a dark photo */
+.framer-n55ye5 p.framer-styles-preset-1vaqcxp{color:rgb(250,245,234)!important}
+
+/* Step-by-step contact form */
+.sf{display:flex;flex-direction:column;gap:14px;width:100%;box-sizing:border-box;color:#faf5ea;font:14px/1.45 "Inter",sans-serif;text-align:left}
+.sf *{box-sizing:border-box;margin:0}
+.sf h3,.sf-field span,.sf button,.sf-step,.sf-link{font-family:"Staatliches",sans-serif;font-weight:400;letter-spacing:.02em}
+.sf h3{font-size:24px;line-height:1.15;outline:none}
+.sf-step{color:#ff8442;font-size:14px}
+.sf-bar{display:flex;gap:6px}
+.sf-bar i{flex:1;height:4px;background:#2c2c2c}
+.sf-bar i.on{background:#ff8442}
+.sf-body{display:flex;flex-direction:column;gap:12px}
+.sf-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px}
+.sf-small{grid-template-columns:repeat(auto-fit,minmax(100px,1fr))}
+.sf-card{display:flex;flex-direction:column;gap:4px;padding:14px;background:#2c2c2c;border:2px solid #444;color:inherit;text-align:left;cursor:pointer;font-size:16px}
+.sf-card strong{font-weight:400}
+.sf-card small{font:12px "Inter",sans-serif;color:#aaa}
+.sf-card[aria-pressed="true"]{border-color:#ff8442;background:#3a281e}
+.sf-field{display:flex;flex-direction:column;gap:6px}
+.sf-field span{color:#ff8442;font-size:17px}
+.sf input,.sf textarea{width:100%;padding:11px 12px;background:#2c2c2c;border:1px solid #444;color:#faf5ea;font:14px "Inter",sans-serif}
+.sf textarea{min-height:90px;resize:vertical}
+.sf-preview{display:grid;grid-template-columns:minmax(90px,auto) 1fr;gap:8px 16px;padding:16px;border:1px solid #444;background:#2c2c2c}
+.sf-preview dt{color:#ff8442}
+.sf-preview dd{overflow-wrap:anywhere;white-space:pre-wrap}
+.sf-error{color:#ffb4a0;min-height:20px}
+.sf-actions{display:flex;gap:10px}
+.sf-next,.sf-back{flex:1;padding:10px 16px;font-size:18px;cursor:pointer;border:1px solid #ff8442}
+.sf-next{background:#ff8442;color:#0a0a0a}
+.sf-back{background:transparent;color:#ff8442}
+.sf-thanks{display:flex;flex-direction:column;align-items:center;gap:14px;padding:24px 8px;text-align:center}
+.sf-thanks .sf-back{flex:none}
+.sf-tick{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;background:#ff8442;color:#0a0a0a;font-size:28px}
+.sf-link{color:#ff8442;font-size:18px}
+.sf button:focus-visible,.sf a:focus-visible{outline:2px solid #faf5ea;outline-offset:2px}
+.sf{scroll-margin-top:100px}
+
+/* large footer phone number */
+.big-phone{display:block;width:100%;text-align:center;white-space:nowrap;text-decoration:none;color:#0a0a0a;font:400 12vw/1.25 "Staatliches",sans-serif;letter-spacing:-.02em}
+
+/* footer credit: one line on wide screens, wraps on phones */
+div:has(> p > a[href="https://www.sozoq.in"]){width:auto!important;max-width:100%!important;height:auto!important;flex-shrink:0!important}
+p:has(> a[href="https://www.sozoq.in"]){white-space:nowrap!important;width:auto!important;line-height:1.8!important}
+@media (max-width:809px){
+  div:has(> p > a[href="https://www.sozoq.in"]){flex-shrink:1!important;white-space:normal!important}
+  p:has(> a[href="https://www.sozoq.in"]){white-space:normal!important;max-width:100%}
+}
